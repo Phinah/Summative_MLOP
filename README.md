@@ -127,7 +127,7 @@ Summative_MLOP/
 ### Prerequisites
 
 - Python 3.8+
-- Node.js 16+ and pnpm (or npm)
+- Reactjs and pnpm (or npm)
 - Docker (optional, for containerized deployment)
 
 ### 1. Clone the Repository
@@ -163,6 +163,10 @@ pnpm install
 
 # Or using npm if pnpm is not available
 npm install
+
+pnpm dev 
+
+npm run dev
 ```
 
 ### 4. Prepare Data
@@ -199,9 +203,9 @@ Or using Python:
 python -m src.api_app
 ```
 
-The API will be available at `http://localhost:8000`
+The API will be available at `https://summative-mlop-2b45.onrender.com/docs`
 
-API Documentation (Swagger UI): `http://localhost:8000/docs`
+API Documentation (Swagger UI): `https://summative-mlop-2b45.onrender.com/docs`
 
 ### Run React Frontend
 
@@ -407,7 +411,7 @@ docker push your-registry/ml-pipeline:latest
 Create `.env` file for frontend:
 
 ```
-VITE_API_URL=http://your-api-url:8000
+VITE_API_URL=https://summative-mlop-2b45.onrender.com/docs
 ```
 
 ## Video Demo
@@ -422,13 +426,6 @@ The demo shows:
 - Metrics & monitoring dashboard
 - Data visualizations
 
-## Deployed URL
-
-[Deployed URL - To be added]
-
-## Results from Locust Load Testing
-
-[Results Summary - To be added]
 
 ### Test Scenarios
 
@@ -443,7 +440,7 @@ The demo shows:
 - Failure rate
 - Latency distribution
 
-[Link to detailed results and screenshots - To be added]
+[Screenshots are in the screenshots folder]
 
 ## Features Implemented
 
@@ -464,13 +461,6 @@ The demo shows:
 - **Testing**: Locust
 - **Deployment**: Docker
 
-## License
-
-[Add your license here]
-
-## Contributors
-
-[Add contributors here]
 
 ## Acknowledgments
 

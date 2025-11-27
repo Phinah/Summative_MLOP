@@ -12,6 +12,11 @@ from datetime import datetime
 from .preprocessing import create_datasets
 from .model import build_model, train_model, evaluate_model, save_model, retrain_model
 from .prediction import predict_single
+# from workers import WorkerEntrypoint, Response
+
+# class Default(WorkerEntrypoint):
+#     async def fetch(self, request):
+#         return Response("Hello World!")
 
 app = FastAPI(title="Medical Image Classifier API")
 
