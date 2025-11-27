@@ -209,6 +209,8 @@ API Documentation (Swagger UI): `https://summative-mlop-2b45.onrender.com/docs`
 
 ### Run React Frontend
 
+https://brilliant-concha-350f9d.netlify.app/
+
 ```bash
 cd frontend
 
@@ -416,7 +418,7 @@ VITE_API_URL=https://summative-mlop-2b45.onrender.com/docs
 
 ## Video Demo
 
-[YouTube Link - To be added]
+https://youtu.be/LDJEASlSciE
 
 The demo shows:
 
